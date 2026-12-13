@@ -53,7 +53,7 @@ Guide researchers through creating structured research plans that incorporate pr
 5. Create timeline with milestones
 6. Establish success criteria and proof requirements
 
-**Output:** Create a research plan document using the template in `assets/templates/research-plan-template.md` (simplified for practical use). For detailed guidance, examples, and checklists, refer to `assets/templates/research-plan-guidance.md`
+**Output:** Create a research plan document using the template in `assets/templates/research-plan-template.md` (simplified for practical use). For detailed guidance, examples, and checklists, refer to `references/research-plan-guidance.md`.
 
 ### 2. Citation Creation
 
@@ -185,10 +185,10 @@ To plan a new research project:
 5. **Develop strategy** - Prioritize sources, plan FAN approach, work chronologically
 6. **Set timeline** - Break into phases with milestones
 **When executing steps 5-6 (Develop strategy & Set timeline):**
-- Provide links to research resources for the specific location
-- **Prioritize:** FamilySearch Wiki and LDSgenealogy.com above all other resources
-- Include links to relevant county/state pages
-- Identify record repositories and their online availability
+- Map each target locality at the date of the event using a **Master Jurisdiction Profile** (`assets/templates/jurisdiction-profile-template.md`, `references/jurisdiction-profiles.md`), keeping civil and ecclesiastical/community units separate
+- **Prioritize:** Official national, state/provincial, county/district, and church archives plus curated free repositories (`references/free-resource-directory.md`), working strictly **Known to Unknown**; use FamilySearch Wiki as a starting orientation index alongside primary custodians rather than above them
+- Include links to relevant country, province/state, or county/parish repositories
+- Identify original record custodians, index coverage limits, and online/onsite availability
 7. **Apply GPS framework** - Ensure plan addresses all five GPS elements
 8. **Define success criteria** - What constitutes adequate proof?
 9.  **Create next actions** - List 5-10 immediate concrete steps
@@ -282,9 +282,13 @@ For detailed guidance on specific topics, load these reference files as needed:
 - `references/evidence-evaluation.md` - Detailed frameworks for conflict resolution
 - `references/research-strategies.md` - Advanced research methodologies
 - `references/gps-guidelines.md` - Genealogical Proof Standard detailed requirements
-- `research-log-guidance.md` - Comprehensive guidance with examples and best practices
-- `research-plan-guidance.md` - Comprehensive guidance with examples and best practices
-- 
+- `references/research-log-guidance.md` - Comprehensive guidance with examples and best practices
+- `references/research-plan-guidance.md` - Comprehensive guidance with examples and best practices
+- `references/jurisdiction-profiles.md` - 11-field Master Jurisdiction schema, 6-region mapping, and anonymized Irish worked example
+- `references/free-resource-directory.md` - Curated free genealogy portals by region and record type
+- `references/us-military-checklist.md` - U.S. military war-by-war eligibility (16-50 window) and NPRC fire reconstruction guidance
+- `references/responsible-ai-and-privacy.md` - Living-person privacy, contributor attribution, physical document handling, Responsible AI, and NGS queries
+
 ## Templates
 
 Output templates are available in `assets/templates/`:
@@ -293,9 +297,29 @@ Output templates are available in `assets/templates/`:
 - `citation-template.md` - Citation library entry
 - `evidence-analysis-template.md` - Evidence analysis report
 - `research-log-template.md` - Research session documentation
-
+- `jurisdiction-profile-template.md` - 11-field Master Jurisdiction profile template
 
 ## Best Practices
+
+### Working Known to Unknown
+- Trace backward one verified step at a time from known recent relatives into historical records
+- Verify each parent-child link with evidence before stepping to the prior generation; never bridge gaps on shared surnames alone
+
+### Living-Person Privacy & Contributor Attribution
+- Treat individuals with `life_status: living` or `unknown` as private by default; suppress exact birth dates, addresses, and biographical details in shared plans or trees unless `consent_recorded: true`
+- Record `contributed_by`, `informed_use`, and `sharing_restrictions` for family photos, Bibles, letters, and oral histories
+
+### Responsible AI Verification & Disclosure
+- Label AI-assisted transcriptions, extractions, or summaries as unverified drafts (`is_ai_draft: true`, `human_verified: false`) until personally verified against original source images
+- Explicitly disclose unverified AI output and never elevate unverified AI drafts to `proven`
+
+### Physical Document Handling
+- Handle originals with clean, dry hands; never laminate or apply tape, staples, or ink markings
+- House originals in acid-free folders/sleeves and digitize at 300-600 DPI archival `TIFF`/`PNG` alongside sharing copies
+
+### NGS-Style Research Queries
+- Scope each archive query or correspondence draft to one focused objective with cited known facts, surname variants, and negative searches already run
+- Keep correspondence to archives as drafts until the user explicitly authorizes sending
 
 ### Creating Citations
 - Cite what you actually consulted (if using database, cite both database and original)

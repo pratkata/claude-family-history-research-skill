@@ -368,3 +368,49 @@ Every citation needs:
 - Check Evidence Explained for your source type
 - Save URL and access date for online sources
 - Note image quality and completeness
+
+---
+
+## SCHOLARLY JOURNAL CITATION STANDARDS (ARTICLE-READY PROFILES)
+
+To ensure sources gathered in research sessions transition seamlessly into peer-reviewed genealogical articles without re-checking archives, align each citation with one of five interconnected authorities:
+
+### Quick Style Comparison
+
+| Rule | EE (4th ed., 2024) | CMOS (18th ed., 2024) | NEHGR (`sample-stylesheet.pdf`) | NGSQ (Rev. Dec 2025) | TAG |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`ibid.`** | Avoid when ambiguous | Avoid (use short notes) | **Never use `ibid.`** | **Never use `ibid.`** | **Never use `Ibid.`** |
+| **Subsequent Note** | Short title + locator | Author, *Short Title*, p. | `[hereafter Short Title]` -> `Short Title` + Key | Concise short form (`ED`, `dwell.`, `IGN`) | Short title + locator |
+| **Months (Notes)** | Full or traditional | Traditional (`Jan.`, `Sept.`) | 5-letter rule (`March`–`July` full; `Jan.`, `Sept.` abbr.) | **3 letters, no period** (`Jan`, `Feb`, `Sep`) | Traditional (`Jan.`, `Sept.`) |
+| **U.S. States** | Traditional (`Mass.`, `N.C.`, `Ohio`) | Traditional non-ZIP | 5-letter rule (`Idaho`, `Iowa`, `Maine`, `Ohio`, `Texas`, `Utah`, `Alaska`, `Hawaii` full; `Mass.`, `Conn.` abbr.) | Traditional, no internal space (`N.C.`, `Vt.`); never 2-letter USPS codes | Traditional non-ZIP |
+| **Non-U.S. Places** | Full or standard English | Full or standard English | Standard full/recognized | **Spelled out in full** (1st and subsequent) | Full hierarchical |
+| **URL Policy** | Full `https://` + `accessed` | Full `https://` | Full `https://` + `accessed` | Keep `www.`, drop scheme (`www.ancestry.com/...`); keep `https://` if no `www.` | **Root domain only in Roman** (`familysearch.org`) |
+| **Special Rules** | Semicolon layers; `; citing ...` | Serial comma; en dashes; optional access date | Small caps Register typography; alphabetical **Key to Short Citations** | Omit `population schedule`; omit Ancestry positive collection names; FamilySearch `IGN` (no URL); `vol:page` (`4:55`); join notes with `Also,` | Descriptive website hierarchy; rejects unsourced online pedigree trees |
+
+### NEHGR Editorial Highlights (`sample-stylesheet.pdf`)
+
+- **Register Typography**: **BOLDFACE CAPS & SMALL CAPS** for main person; REGULAR CAPS & SMALL CAPS with lowercase Roman numerals (`i.`, `ii.`) for children (semicolons for subject vital events `b.`, `bap.`, `m.`, `d.`, `bur.`, `unm.`, `d.y.`, `div.`, `Co.`; commas for spouse details); *italics* for grandchildren and lineage lines with non-italic superscript generation numbers (`(John Amory^8, John^7–5, Ebenezer^4, John^3–2, Percival^1)`).
+- **Personal Names & Dates**: Space between initials (`C. P. Frenyear`), `"Nickname"` in quotes, no comma before `Jr.`/`Sr.`, maiden surname `(Smith) Doe` or `(Smith) (Doe) Roe`, `_____` or `[?]` for unknown name, `Smith/Smyth` variant slash. Prose dates are `day month year` (`1 November 1837`); pre-1752 double dates `1714/5` or `1714[/5]`. Spell out numbers `1`–`99` (numerals `100`+, measurements, `percent`, and `age 6`).
+- **Short Citations**: End the first full footnote with `[hereafter Short Title]`; NEVER use `ibid.`; compile an alphabetical **Key to Short Citations** section at the article start.
+
+### NGSQ Style Sheet (Rev. 12/8/2025) Highlights
+
+- Cite the **underlying document first** before website details; join multiple sources in one note with `Also,`; use `see` without a comma after explanatory prose.
+- In U.S. censuses, omit `population schedule` (`pop. sch.`); spell out `enumeration district (ED)`, `dwelling`, `family`, `folio`, `precinct`, `district` on first use, then abbreviate `ED`, `dwell.`, `fam.`, `dwell./fam.`, `fol.`, `prect.`, `dist.` Keep `Co.`, `p.`, `Twp.`, `household`, `sheet`.
+- Use en dash for full marriage names (`John Smith–Mary Roe`), hyphen for hyphenated surnames (`Smith-Roe`), `[—?—]` for unknown name, and only maiden name in parentheses for multiple marriages (`Joan (Hewlett) Kingsley Boyd Summers`).
+- **Provider specifics**: Ancestry omits collection titles in positive citations (keeps them in negative searches). FamilySearch omits URLs and uses `Image Group Number (IGN) 5160809` then `IGN 5160809`. NARA uses `Record Group (RG)` then `RG` and `National Archives (NA)–St. Louis`. Quote Find A Grave handles (`"No Reins"`). Tables and charts are self-contained (first note in a table must be full).
+
+### TAG Highlights
+
+- Follows CMOS notes closely (~8,000-word article guideline) and forbids `Ibid.`
+- Describe the website hierarchy in text and provide **only the root domain in Roman type** (`familysearch.org`, `ancestry.com`, `findagrave.com`, `fold3.com`, `americanancestors.org`).
+- Never cite unsourced online pedigree trees; cite only analytical studies with author, title, and publication date.
+
+### Multi-Style Synthetic Worked Example (1880 U.S. Census)
+
+- **EE 4th**: `1880 U.S. census, Worcester County, Massachusetts, population schedule, town of Paxton, enumeration district (ED) 812, p. 14B, dwelling 132, family 141, Thomas Aldridge household; digital image, FamilySearch (https://www.familysearch.org/ark:/61903/1:1:example : accessed 12 April 2026); citing NARA microfilm publication T9, roll 564.`
+- **CMOS 18th**: `1880 U.S. Census, Worcester County, Mass., population schedule, town of Paxton, ED 812, p. 14B, dwelling 132, family 141, Thomas Aldridge household, FamilySearch, https://www.familysearch.org/ark:/61903/1:1:example, NARA microfilm T9, roll 564.`
+- **NEHGR**: `1880 U.S. Census, Paxton, Worcester Co., Mass., roll 564, p. 14B, Thomas Aldridge household, FamilySearch (https://www.familysearch.org/ark:/61903/1:1:example : accessed 12 April 2026), citing NARA microfilm T9 [hereafter 1880 U.S. Census, Paxton, Mass.].`
+- **NGSQ**: `1880 U.S. census, Worcester Co., Mass., town of Paxton, enumeration district (ED) 812, p. 14B, dwelling 132, family 141, Thomas Aldridge household; imaged from National Archives (NA) microfilm T9, roll 564, in "United States Census, 1880," FamilySearch, Image Group Number (IGN) 5160809, accessed 12 Apr 2026.`
+- **TAG**: `1880 U.S. census, town of Paxton, Worcester Co., Mass., ED 812, p. 14B, dwelling 132, family 141, Thomas Aldridge household; digital image in United States Census, 1880, at familysearch.org, from NARA microfilm T9, roll 564.`
+

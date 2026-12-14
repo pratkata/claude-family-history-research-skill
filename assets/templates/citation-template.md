@@ -24,12 +24,22 @@
 
 ---
 
-## Source List Entry
+## Source List Entry (CMOS 18th / EE Bibliography)
 
 [Bibliography format]
 
 **Example:**
 U.S. Census. 1870. Coshocton County, Ohio. Population schedule. Digital images. FamilySearch. https://www.familysearch.org. NARA microfilm publication M593.
+
+---
+
+## Journal Article Variants (No `ibid.`, Non-ZIP State Abbreviations)
+
+- **NEHGR (`[hereafter Short Key]`)**: [Append `[hereafter Short Title]` to first full note; use `March`–`July` and 5-letter states in full, `Jan.`, `Sept.`, `Mass.` abbreviated]
+- **NEHGR Key to Short Citations Entry**: `[Short Key] — [Full expansion omitting hereafter clause]`
+- **NGSQ (Rev. Dec 2025)**: [Underlying doc first; omit `population schedule`; 3-letter periodless months (`Apr`, `Sep`); non-U.S. places full; `www.` drop scheme or FamilySearch `Image Group Number (IGN)` without URL]
+- **TAG**: [CMOS note style; descriptive website path + root domain only in Roman type (`familysearch.org`, `ancestry.com`); no pedigree database citations]
+- **CMOS 18th (Short Note)**: [Author/Record Short Title, volume/page; replaces `ibid.`]
 
 ---
 

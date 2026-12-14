@@ -73,11 +73,11 @@ Generate properly formatted genealogical citations following Evidence Explained 
 - Published books and manuscripts
 
 **Citation Process:**
-1. Identify source type and access method
-2. Gather core information (who, what, when, where)
-3. Build full reference note citation using appropriate template from `references/citation-templates.md`
-4. Create short form for subsequent references
-5. Generate source list entry for bibliography
+1. Identify source type and access method (and classify original vs. derivative vs. authored)
+2. Gather core atomic elements (who, what, when, where, repository, locator, URL, access date)
+3. Build full reference note citation using Evidence Explained (4th ed.) and target journal style from `references/citation-templates.md` (**CMOS 18th**, **NEHGR** per `sample-stylesheet.pdf`, **NGSQ Rev. Dec 2025**, or **TAG**)
+4. Create an unambiguous short form (`[hereafter Short Title]` / NEHGR Key entry or short title; NEVER use `ibid.` or 2-letter USPS state codes)
+5. Generate source list / bibliography entry
 6. Assess source quality (original vs. derivative, primary vs. secondary)
 
 **Output:** Citation entry using template in `assets/templates/citation-template.md`
@@ -199,18 +199,18 @@ Reference `references/research-strategies.md` for detailed methodologies.
 
 To create a proper citation:
 
-1. **Identify source type** - Census, vital record, land record, etc.
+1. **Identify source type** - Census, vital record, church, probate, land, military, periodical article, etc.
 2. **Determine access method** - Original, microfilm, digital image, database, transcription
 3. **Gather information:**
    - Subject/individual name
-   - Record type and date
+   - Record type and date (preserving pre-1752 double dates where applicable)
    - Repository and collection
-   - Specific location (volume, page, entry)
+   - Specific location (volume, page, ED, dwelling, family, IGN/FHL film)
    - URL and access date (if online)
-4. **Select appropriate template** - See `references/citation-templates.md`
-5. **Build full citation** - Follow template for source type
-6. **Create short form** - Abbreviated version for subsequent references
-7. **Generate source list entry** - Formatted for bibliography
+4. **Select appropriate template** - See `references/citation-templates.md` (Evidence Explained 4th ed. baseline plus **CMOS 18th**, **NEHGR**, **NGSQ Rev. Dec 2025**, and **TAG** profiles)
+5. **Build full citation** - Apply target journal rules (for example: omit `population schedule` and keep 3-letter periodless months in NGSQ; apply the 5-letter month/state rule and `[hereafter Short Title]` in NEHGR; use root domain only in TAG; NEVER use `ibid.` or 2-letter USPS state codes)
+6. **Create short form** - Unambiguous short citation (`Short Title` + page/locator; for NEHGR add the alphabetical Key to Short Citations entry)
+7. **Generate source list entry** - Formatted for CMOS bibliography or NEHGR Key to Short Citations
 8. **Assess source quality:**
    - Original, derivative, or authored?
    - Primary, secondary, or undetermined information?
